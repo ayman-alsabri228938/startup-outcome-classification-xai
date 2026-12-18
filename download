@@ -1,0 +1,12 @@
+# Raw data & large generated archives (do not redistribute third-party datasets)
+*.csv
+*.zip
+*.pkl
+*.joblib
+*.gz
+
+# Jupyter / Colab checkpoints
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
